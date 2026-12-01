@@ -1,0 +1,19 @@
+{
+  "name": "session5-library-api",
+  "version": "1.0.0",
+  "description": "Session 5 - Library API with MVC structure (controllers/models)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "joi": "^17.11.0",
+    "mssql": "^10.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
